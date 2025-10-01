@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+python-dateutil
+openpyxl
+pyyaml
+flask
+plotly
+pyarrow
+fuzzywuzzy[speedup]
+python-levenshtein
+pillow
